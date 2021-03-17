@@ -85,7 +85,6 @@ if(input < 10){
 
 
 
-https://us02web.zoom.us/my/jinseopc?pwd=UFcrRnAvcVZRRTNkajVudVZYenFkdz09
 
 다음시간에는 실습문제 풀던거 마저 풀고 시작
 ********
